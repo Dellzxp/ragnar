@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAGNAR Academia | Musculação, Funcional, HIIT e Cardio</title>
+  <meta name="description" content="Academia fictícia RAGNAR: musculação, treino funcional, HIIT e condicionamento físico. Conheça modalidades, ambientes, planos e agende sua visita.">
+  <meta name="theme-color" content="#070707">
+  <meta name="author" content="Projeto demonstrativo RAGNAR">
+  <link rel="canonical" href="https://ragnar.example/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RAGNAR Academia">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="RAGNAR Academia | Musculação, Funcional, HIIT e Cardio">
+  <meta property="og:description" content="Academia fictícia RAGNAR: musculação, treino funcional, HIIT e condicionamento físico. Conheça modalidades, ambientes, planos e agende sua visita.">
+  <meta property="og:url" content="https://ragnar.example/">
+  <meta property="og:image" content="https://ragnar.example/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RAGNAR Academia — Força não se encontra. Se constrói.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RAGNAR Academia | Musculação, Funcional, HIIT e Cardio">
+  <meta name="twitter:description" content="Academia fictícia RAGNAR: musculação, treino funcional, HIIT e condicionamento físico. Conheça modalidades, ambientes, planos e agende sua visita.">
+  <meta name="twitter:image" content="https://ragnar.example/assets/images/og-image.jpg">
+
+  <!-- Icons / Fonts -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/hero.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>
+    document.documentElement.classList.add('js');
+    window.setTimeout(function () {
+      if (!window.__ragnarReady) document.documentElement.classList.remove('js');
+    }, 3000);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ExerciseGym",
+        "@id": "https://ragnar.example/#academia",
+        "name": "RAGNAR Academia",
+        "description": "Academia fictícia de musculação, treino funcional, HIIT e condicionamento físico. Projeto demonstrativo.",
+        "url": "https://ragnar.example/",
+        "image": "https://ragnar.example/assets/images/og-image.jpg",
+        "priceRange": "R$ 119,90 - R$ 259,90",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua das Indústrias, 1420 (endereço fictício)",
+          "addressLocality": "Cidade Exemplo",
+          "addressRegion": "SP",
+          "postalCode": "00000-000",
+          "addressCountry": "BR"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:00", "closes": "23:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ragnar.example/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Como faço a matrícula?", "acceptedAnswer": { "@type": "Answer", "text": "Escolha um plano, preencha o formulário de interesse e a equipe entra em contato para combinar visita e contratação. Neste site demonstrativo, o formulário não envia dados." } },
+          { "@type": "Question", "name": "Quais modalidades estão disponíveis?", "acceptedAnswer": { "@type": "Answer", "text": "Musculação, treinamento funcional, HIIT e condicionamento físico." } },
+          { "@type": "Question", "name": "Quais planos existem?", "acceptedAnswer": { "@type": "Answer", "text": "RAGNAR START (R$ 119,90/mês), RAGNAR PRO (R$ 179,90/mês) e RAGNAR BLACK (R$ 259,90/mês), valores fictícios." } },
+          { "@type": "Question", "name": "Existem planos mensais?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Todos os planos são mensais e não exigem fidelidade mínima." } },
+          { "@type": "Question", "name": "Qual é o horário de funcionamento?", "acceptedAnswer": { "@type": "Answer", "text": "Segunda a sexta das 6h às 23h; sábado das 8h às 14h; domingos e feriados fechado. Horários fictícios." } },
+          { "@type": "Question", "name": "Posso conhecer a academia antes de me matricular?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Agende uma visita pelo formulário ou telefone demonstrativo e conheça os ambientes." } },
+          { "@type": "Question", "name": "A academia oferece acompanhamento?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Todos os planos incluem treino inicial montado na recepção; PRO e BLACK têm revisões e avaliações periódicas; BLACK inclui acompanhamento individual." } },
+          { "@type": "Question", "name": "Os dados do formulário são enviados?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O projeto é demonstrativo e não possui backend. O formulário valida os campos no navegador e nada é transmitido ou armazenado." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===== BARRA SUPERIOR + MENU (OVERLAY ATÉ 59.99rem) ===== -->
+  <header class="topbar" id="topbar">
+    <div class="topbar__bar">
+      <a class="brand" href="#inicio" aria-label="RAGNAR — voltar ao início">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">RAGNAR</span>
+      </a>
+
+      <nav class="topnav" aria-label="Navegação principal">
+        <a href="#protocolos">Modalidades</a>
+        <a href="#planta">Ambientes</a>
+        <a href="#niveis">Planos</a>
+        <a href="#registro">Equipe</a>
+        <a href="#manual">Dúvidas</a>
+        <a href="#base">Contato</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a class="btn btn--primary topbar__cta" href="#solicitacao">Solicitar matrícula</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menu">
+          <span class="menu-toggle__label" aria-hidden="true">Menu</span>
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="menu-panel" id="siteNav" aria-label="Menu de navegação">
+      <div class="menu-panel__inner">
+        <a class="menu-panel__link" href="#inicio">Início</a>
+        <a class="menu-panel__link" href="#protocolos">Modalidades</a>
+        <a class="menu-panel__link" href="#planta">Ambientes</a>
+        <a class="menu-panel__link" href="#niveis">Planos</a>
+        <a class="menu-panel__link" href="#registro">Equipe</a>
+        <a class="menu-panel__link" href="#manual">Dúvidas</a>
+        <a class="menu-panel__link" href="#base">Contato</a>
+        <div class="menu-panel__foot">
+          <a class="btn btn--primary" href="#solicitacao">Solicitar matrícula</a>
+          <p class="fineprint">Projeto demonstrativo — nenhum dado é enviado.</p>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <figure class="hero__media">
+        <img src="assets/images/hero.jpg" width="2000" height="1250" alt="Atleta em treino de força na RAGNAR, em preto e branco" fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title">Força não se encontra.<br><span class="hero__outline">Se constrói.</span></h1>
+        <p class="hero__lede">Musculação, funcional, HIIT e condicionamento em um só lugar, para quem entende que evolução exige técnica, presença e repetição — sem atalhos, sem promessas fáceis.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#solicitacao">Solicitar matrícula</a>
+          <a class="btn btn--ghost" href="#protocolos">Ver modalidades</a>
+        </div>
+
+        <p class="hero__hours">Segunda a sexta, 6h–23h · Sábado, 8h–14h</p>
+      </div>
+    </section>
+
+    <!-- ===== MANIFESTO ===== -->
+    <section class="section section--paper sobre" id="aviso" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="sobre__grid">
+          <div class="sobre__copy reveal">
+            <h2 id="sobre-title">O método é simples. A execução é que exige.</h2>
+            <p>A RAGNAR nasceu de uma ideia direta: força não é sorte nem dom. É o resultado de repetição bem feita, semana após semana. O ambiente foi pensado para eliminar distrações e colocar o treino no centro.</p>
+            <p>Aqui, cada aluno recebe um caminho claro — do primeiro treino à progressão de carga — com acompanhamento próximo e espaço para treinar sério, no seu ritmo e com técnica.</p>
+          </div>
+          <figure class="sobre__media reveal">
+            <img src="assets/images/sobre.jpg" width="1000" height="1200" loading="lazy" decoding="async" alt="Atleta segurando halteres durante um treino de força na RAGNAR">
+          </figure>
+        </div>
+
+        <ul class="principles">
+          <li class="principle reveal">
+            <h3 class="principle__name">Disciplina</h3>
+            <p>Aparecer nos dias em que não dá vontade. É isso que separa intenção de resultado.</p>
+          </li>
+          <li class="principle reveal">
+            <h3 class="principle__name">Constância</h3>
+            <p>Progresso previsível vem de frequência sustentável, não de treinos heroicos isolados.</p>
+          </li>
+          <li class="principle reveal">
+            <h3 class="principle__name">Evolução</h3>
+            <p>Carga, técnica e condicionamento sobem juntos quando o processo é acompanhado de perto.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== MODALIDADES ===== -->
+    <section class="section section--dark protocolos" id="protocolos" aria-labelledby="protocolos-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="protocolos-title">Escolha como você quer treinar.</h2>
+          <p>Quatro modalidades, uma mesma exigência: técnica, presença e progressão. Selecione uma modalidade para ver os detalhes.</p>
+        </header>
+
+        <div class="protocols__layout reveal">
+          <div class="protocols__tabs" role="tablist" aria-label="Modalidades" aria-orientation="vertical">
+            <button class="protocol-tab is-active" id="proto-tab-1" type="button" role="tab" aria-selected="true" aria-controls="proto-panel-1" tabindex="0">
+              <span class="protocol-tab__name">Musculação</span>
+              <span class="protocol-tab__tag">Força</span>
+            </button>
+            <button class="protocol-tab" id="proto-tab-2" type="button" role="tab" aria-selected="false" aria-controls="proto-panel-2" tabindex="-1">
+              <span class="protocol-tab__name">Treinamento Funcional</span>
+              <span class="protocol-tab__tag">Mobilidade</span>
+            </button>
+            <button class="protocol-tab" id="proto-tab-3" type="button" role="tab" aria-selected="false" aria-controls="proto-panel-3" tabindex="-1">
+              <span class="protocol-tab__name">HIIT</span>
+              <span class="protocol-tab__tag">Intensidade</span>
+            </button>
+            <button class="protocol-tab" id="proto-tab-4" type="button" role="tab" aria-selected="false" aria-controls="proto-panel-4" tabindex="-1">
+              <span class="protocol-tab__name">Condicionamento Físico</span>
+              <span class="protocol-tab__tag">Resistência</span>
+            </button>
+          </div>
+
+          <div class="protocols__panels">
+            <article class="protocol" id="proto-panel-1" role="tabpanel" aria-labelledby="proto-tab-1" tabindex="0">
+              <figure class="protocol__media">
+                <img src="assets/images/mod-musculacao.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Barra com anilhas sendo levantada em treino de musculação">
+              </figure>
+              <div class="protocol__info">
+                <h3>Musculação</h3>
+                <p class="protocol__desc">Treino de força com progressão de carga, orientação técnica e periodização para evoluir com segurança.</p>
+                <dl class="protocol__specs">
+                  <div><dt>Foco</dt><dd>Força e hipertrofia</dd></div>
+                  <div><dt>Formato</dt><dd>Sala de musculação e pesos livres</dd></div>
+                  <div><dt>Intensidade</dt><dd>Média a alta</dd></div>
+                  <div><dt>Sessão</dt><dd>50–70 min</dd></div>
+                </dl>
+                <button class="btn btn--primary protocol__cta" type="button" data-modalidade="Musculação">Quero este treino</button>
+              </div>
+            </article>
+
+            <article class="protocol" id="proto-panel-2" role="tabpanel" aria-labelledby="proto-tab-2" tabindex="0" hidden>
+              <figure class="protocol__media">
+                <img src="assets/images/mod-funcional.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Aluna realizando exercício de core em colchonete na área funcional">
+              </figure>
+              <div class="protocol__info">
+                <h3>Treinamento Funcional</h3>
+                <p class="protocol__desc">Movimentos que unem mobilidade, estabilidade e condicionamento para um corpo mais útil no dia a dia e no esporte.</p>
+                <dl class="protocol__specs">
+                  <div><dt>Foco</dt><dd>Mobilidade, estabilidade e core</dd></div>
+                  <div><dt>Formato</dt><dd>Área funcional e peso corporal</dd></div>
+                  <div><dt>Intensidade</dt><dd>Média</dd></div>
+                  <div><dt>Sessão</dt><dd>45–60 min</dd></div>
+                </dl>
+                <button class="btn btn--primary protocol__cta" type="button" data-modalidade="Treinamento Funcional">Quero este treino</button>
+              </div>
+            </article>
+
+            <article class="protocol" id="proto-panel-3" role="tabpanel" aria-labelledby="proto-tab-3" tabindex="0" hidden>
+              <figure class="protocol__media">
+                <img src="assets/images/mod-hiit.jpg" width="1000" height="700" loading="lazy" decoding="async" alt="Aluna em posição atlética durante treino intervalado de alta intensidade">
+              </figure>
+              <div class="protocol__info">
+                <h3>HIIT</h3>
+                <p class="protocol__desc">Sessões curtas de alta intensidade em intervalos, para quem tem pouco tempo e muita disposição para suar.</p>
+                <dl class="protocol__specs">
+                  <div><dt>Foco</dt><dd>Potência e condicionamento</dd></div>
+                  <div><dt>Formato</dt><dd>Intervalos de alta intensidade</dd></div>
+                  <div><dt>Intensidade</dt><dd>Alta</dd></div>
+                  <div><dt>Sessão</dt><dd>20–30 min</dd></div>
+                </dl>
+                <button class="btn btn--primary protocol__cta" type="button" data-modalidade="HIIT">Quero este treino</button>
+              </div>
+            </article>
+
+            <article class="protocol" id="proto-panel-4" role="tabpanel" aria-labelledby="proto-tab-4" tabindex="0" hidden>
+              <figure class="protocol__media">
+                <img src="assets/images/mod-condicionamento.jpg" width="1400" height="1039" loading="lazy" decoding="async" alt="Aluna treinando em aparelho de musculação com foco em resistência">
+              </figure>
+              <div class="protocol__info">
+                <h3>Condicionamento Físico</h3>
+                <p class="protocol__desc">Trabalho de resistência e capacidade cardiovascular para sustentar o ritmo por mais tempo.</p>
+                <dl class="protocol__specs">
+                  <div><dt>Foco</dt><dd>Resistência e capacidade cardiovascular</dd></div>
+                  <div><dt>Formato</dt><dd>Cardio e circuito</dd></div>
+                  <div><dt>Intensidade</dt><dd>Média a alta</dd></div>
+                  <div><dt>Sessão</dt><dd>40–60 min</dd></div>
+                </dl>
+                <button class="btn btn--primary protocol__cta" type="button" data-modalidade="Condicionamento Físico">Quero este treino</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="fineprint protocols__note reveal">Parâmetros ilustrativos — projeto demonstrativo.</p>
+      </div>
+    </section>
+
+    <!-- ===== AMBIENTES ===== -->
+    <section class="section section--paper planta" id="planta" aria-labelledby="planta-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="planta-title">Um espaço feito para treinar sério.</h2>
+          <p>Cinco ambientes para diferentes momentos do treino — do aquecimento à última série. Escolha um ambiente para conhecê-lo.</p>
+        </header>
+
+        <div class="planta__grid">
+          <figure class="planta__map reveal">
+            <svg viewBox="0 0 640 480" role="img" aria-labelledby="planta-svg-title planta-svg-desc">
+              <title id="planta-svg-title">Planta ilustrativa da academia fictícia RAGNAR</title>
+              <desc id="planta-svg-desc">Desenho técnico estilizado com cinco ambientes: musculação, pesos livres, espaço funcional, cardio e alongamento, além da circulação e da entrada.</desc>
+              <g class="plan-zone" data-zone="1">
+                <rect x="48" y="48" width="250" height="196" class="plan-zone__box"/>
+                <text x="60" y="76" class="plan-zone__label">Musculação</text>
+                <text x="60" y="92" class="plan-note">Máquinas e estações</text>
+              </g>
+              <g class="plan-zone" data-zone="2">
+                <rect x="48" y="244" width="160" height="168" class="plan-zone__box"/>
+                <text x="60" y="272" class="plan-zone__label">Pesos livres</text>
+                <text x="60" y="288" class="plan-note">Halteres e barras</text>
+              </g>
+              <g class="plan-zone" data-zone="3">
+                <rect x="208" y="244" width="194" height="168" class="plan-zone__box"/>
+                <text x="220" y="272" class="plan-zone__label">Funcional</text>
+                <text x="220" y="288" class="plan-note">Cordas e peso corporal</text>
+              </g>
+              <g class="plan-zone" data-zone="4">
+                <rect x="298" y="48" width="294" height="122" class="plan-zone__box"/>
+                <text x="310" y="76" class="plan-zone__label">Cardio</text>
+                <text x="310" y="92" class="plan-note">Esteiras, bikes e remadores</text>
+              </g>
+              <g class="plan-zone" data-zone="5">
+                <rect x="402" y="170" width="190" height="242" class="plan-zone__box"/>
+                <text x="414" y="198" class="plan-zone__label">Alongamento</text>
+                <text x="414" y="214" class="plan-note">Mobilidade e recuperação</text>
+              </g>
+              <rect x="298" y="170" width="104" height="74" class="plan-zone__box plan-zone__box--plain"/>
+              <text x="350" y="211" text-anchor="middle" class="plan-note">Circulação</text>
+              <rect x="48" y="48" width="544" height="364" class="plan-wall"/>
+              <path d="M305 462 L305 414" class="plan-entry"/>
+              <path d="M298 420 L312 420 L305 408 Z" class="plan-entry-head"/>
+              <text x="317" y="452" class="plan-entry-text">Entrada</text>
+            </svg>
+            <figcaption class="fineprint">Planta ilustrativa — sem escala real.</figcaption>
+          </figure>
+
+          <div class="planta__info reveal">
+            <div class="zones" role="group" aria-label="Ambientes da academia">
+              <button class="zone-btn is-active" type="button" data-zone-btn="1" aria-pressed="true" aria-controls="zona-1">
+                <span class="zone-btn__name">Musculação</span>
+                <span class="zone-btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <button class="zone-btn" type="button" data-zone-btn="2" aria-pressed="false" aria-controls="zona-2">
+                <span class="zone-btn__name">Pesos livres</span>
+                <span class="zone-btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <button class="zone-btn" type="button" data-zone-btn="3" aria-pressed="false" aria-controls="zona-3">
+                <span class="zone-btn__name">Espaço funcional</span>
+                <span class="zone-btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <button class="zone-btn" type="button" data-zone-btn="4" aria-pressed="false" aria-controls="zona-4">
+                <span class="zone-btn__name">Área de cardio</span>
+                <span class="zone-btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <button class="zone-btn" type="button" data-zone-btn="5" aria-pressed="false" aria-controls="zona-5">
+                <span class="zone-btn__name">Alongamento</span>
+                <span class="zone-btn__arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+
+            <div class="planta__details">
+              <figure class="zone-panel" id="zona-1" data-zone-panel="1">
+                <div class="zone-panel__media">
+                  <img src="assets/images/est-musculacao.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Sala de musculação com racks, barras e equipamentos de força">
+                </div>
+                <figcaption>
+                  <h3>Área de musculação</h3>
+                  <p>Máquinas e estações para um treino completo, com espaço de circulação entre os equipamentos.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="zone-panel" id="zona-2" data-zone-panel="2" hidden>
+                <div class="zone-panel__media">
+                  <img src="assets/images/est-pesos-livres.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="Fileira de halteres na área de pesos livres">
+                </div>
+                <figcaption>
+                  <h3>Pesos livres</h3>
+                  <p>Halteres, barras e anilhas para quem constrói força com movimentos livres.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="zone-panel" id="zona-3" data-zone-panel="3" hidden>
+                <div class="zone-panel__media">
+                  <img src="assets/images/est-funcional.jpg" width="1400" height="935" loading="lazy" decoding="async" alt="Atleta usando cordas navais no espaço funcional">
+                </div>
+                <figcaption>
+                  <h3>Espaço funcional</h3>
+                  <p>Área aberta com cordas e equipamentos para mobilidade, estabilidade e condicionamento.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="zone-panel" id="zona-4" data-zone-panel="4" hidden>
+                <div class="zone-panel__media">
+                  <img src="assets/images/est-cardio.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Área de cardio com esteiras, bikes e remadores">
+                </div>
+                <figcaption>
+                  <h3>Área de cardio</h3>
+                  <p>Esteiras, bikes e remadores para aquecer, condicionar e completar o treino.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="zone-panel" id="zona-5" data-zone-panel="5" hidden>
+                <div class="zone-panel__media">
+                  <img src="assets/images/est-alongamento.jpg" width="1400" height="883" loading="lazy" decoding="async" alt="Pessoa em alongamento de yoga ao ar livre em silhueta">
+                </div>
+                <figcaption>
+                  <h3>Alongamento</h3>
+                  <p>Cantos dedicados para mobilidade e recuperação antes e depois do esforço.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PLANOS ===== -->
+    <section class="section section--dark niveis" id="niveis" aria-labelledby="niveis-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="niveis-title">Planos sem letra miúda.</h2>
+          <p>Valores mensais claros, sem taxa de matrícula e sem fidelidade. Compare o que cada plano inclui e escolha o seu.</p>
+        </header>
+
+        <div class="matrix-wrap reveal">
+          <table class="matrix">
+            <caption class="sr-only">Comparativo dos planos RAGNAR START, PRO e BLACK</caption>
+            <thead>
+              <tr>
+                <th scope="col" class="matrix__spec-head"><span class="sr-only">Item incluso</span></th>
+                <th scope="col">
+                  <div class="plan-head">
+                    <h3 class="plan-head__name" id="nivel-start"><span>Ragnar</span> Start</h3>
+                    <p class="plan-head__price"><span>R$</span>119,90<small>/ mês</small></p>
+                    <p class="plan-head__desc">Para começar pelo essencial e criar o hábito de treinar.</p>
+                    <button class="btn btn--ghost plan-head__cta" type="button" data-plan="START">Escolher o START</button>
+                  </div>
+                </th>
+                <th scope="col" class="col-pro">
+                  <div class="plan-head">
+                    <span class="plan-head__badge">Recomendado</span>
+                    <h3 class="plan-head__name" id="nivel-pro"><span>Ragnar</span> Pro</h3>
+                    <p class="plan-head__price"><span>R$</span>179,90<small>/ mês</small></p>
+                    <p class="plan-head__desc">Todas as modalidades com acompanhamento periódico. O equilíbrio entre acesso e evolução.</p>
+                    <button class="btn btn--dark plan-head__cta" type="button" data-plan="PRO">Escolher o PRO</button>
+                  </div>
+                </th>
+                <th scope="col">
+                  <div class="plan-head">
+                    <h3 class="plan-head__name" id="nivel-black"><span>Ragnar</span> Black</h3>
+                    <p class="plan-head__price"><span>R$</span>259,90<small>/ mês</small></p>
+                    <p class="plan-head__desc">Experiência completa para quem quer atenção de perto em cada etapa.</p>
+                    <button class="btn btn--ghost plan-head__cta" type="button" data-plan="BLACK">Escolher o BLACK</button>
+                  </div>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Musculação e cardio</th>
+                <td><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+                <td class="col-pro"><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+                <td><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Treinamento funcional, HIIT e condicionamento</th>
+                <td><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td class="col-pro"><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+                <td><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Treino inicial montado na recepção</th>
+                <td><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+                <td class="col-pro"><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+                <td><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Avaliação física</th>
+                <td><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td class="col-pro"><span class="mark mark--detail">A cada 60 dias</span></td>
+                <td><span class="mark mark--detail">Mensal</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Revisão de treino</th>
+                <td><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td class="col-pro"><span class="mark mark--detail">Mensal</span></td>
+                <td><span class="mark mark--detail">Mensal</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Acompanhamento individual</th>
+                <td><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td class="col-pro"><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td><span class="mark mark--detail">2x por semana</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Alongamento assistido e prioridade na recepção</th>
+                <td><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td class="col-pro"><span class="mark mark--no" aria-hidden="true">—</span><span class="sr-only">Não incluído</span></td>
+                <td><span class="mark"><span class="mark__dot" aria-hidden="true"></span>Incluído</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Acesso</th>
+                <td><span class="mark mark--detail">Segunda a sábado</span></td>
+                <td class="col-pro"><span class="mark mark--detail">Segunda a sábado</span></td>
+                <td><span class="mark mark--detail">Segunda a sábado</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="plan-stack reveal">
+          <article class="plan-card" aria-labelledby="card-start">
+            <h3 class="plan-card__name" id="card-start"><span>Ragnar</span> Start</h3>
+            <p class="plan-card__price"><span>R$</span>119,90<small>/ mês</small></p>
+            <p class="plan-card__desc">Para começar pelo essencial e criar o hábito de treinar.</p>
+            <ul class="plan-card__list">
+              <li>Musculação e cardio liberados</li>
+              <li>Treino inicial montado na recepção</li>
+              <li>Acesso de segunda a sábado</li>
+            </ul>
+            <p class="plan-card__limits-title">Não inclui</p>
+            <ul class="plan-card__list plan-card__list--limits">
+              <li>Funcional, HIIT e condicionamento</li>
+              <li>Avaliação física periódica</li>
+            </ul>
+            <button class="btn btn--ghost plan-card__cta" type="button" data-plan="START">Escolher o START</button>
+          </article>
+
+          <article class="plan-card plan-card--featured" aria-labelledby="card-pro">
+            <span class="plan-card__badge">Recomendado</span>
+            <h3 class="plan-card__name" id="card-pro"><span>Ragnar</span> Pro</h3>
+            <p class="plan-card__price"><span>R$</span>179,90<small>/ mês</small></p>
+            <p class="plan-card__desc">Todas as modalidades com acompanhamento periódico. O equilíbrio entre acesso e evolução.</p>
+            <ul class="plan-card__list">
+              <li>Tudo do plano START</li>
+              <li>Acesso a todas as modalidades</li>
+              <li>Avaliação física a cada 60 dias</li>
+              <li>Revisão de treino mensal</li>
+            </ul>
+            <button class="btn btn--dark plan-card__cta" type="button" data-plan="PRO">Escolher o PRO</button>
+          </article>
+
+          <article class="plan-card" aria-labelledby="card-black">
+            <h3 class="plan-card__name" id="card-black"><span>Ragnar</span> Black</h3>
+            <p class="plan-card__price"><span>R$</span>259,90<small>/ mês</small></p>
+            <p class="plan-card__desc">Experiência completa para quem quer atenção de perto em cada etapa.</p>
+            <ul class="plan-card__list">
+              <li>Tudo do plano PRO</li>
+              <li>2 acompanhamentos individuais por semana</li>
+              <li>Avaliação física mensal</li>
+              <li>Alongamento assistido e prioridade na recepção</li>
+            </ul>
+            <button class="btn btn--ghost plan-card__cta" type="button" data-plan="BLACK">Escolher o BLACK</button>
+          </article>
+        </div>
+
+        <p class="fineprint matrix-note">Valores, planos e benefícios fictícios, apenas para demonstração.</p>
+      </div>
+    </section>
+
+    <!-- ===== MATRÍCULA ===== -->
+    <section class="section section--paper solicitacao" id="solicitacao" aria-labelledby="solicitacao-title">
+      <div class="container">
+        <div class="request__grid">
+          <div class="request__intro reveal">
+            <h2 id="solicitacao-title">Dê o primeiro passo.</h2>
+            <p class="lead">Escolha um plano, preencha seus dados e a equipe entra em contato para combinar sua visita e a contratação.</p>
+          </div>
+
+          <div class="sheet reveal">
+            <form class="form" id="signupForm" novalidate aria-labelledby="solicitacao-title">
+              <div class="field field--full" data-field="nome">
+                <label for="nome">Nome completo</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" maxlength="120" required aria-describedby="err-nome">
+                <p class="field__error" id="err-nome" hidden></p>
+              </div>
+
+              <div class="field" data-field="email">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" spellcheck="false" autocapitalize="none" required aria-describedby="err-email">
+                <p class="field__error" id="err-email" hidden></p>
+              </div>
+
+              <div class="field" data-field="telefone">
+                <label for="telefone">Telefone</label>
+                <input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(11) 91234-5678" required aria-describedby="err-telefone">
+                <p class="field__error" id="err-telefone" hidden></p>
+              </div>
+
+              <div class="field" data-field="plano">
+                <label for="plano">Plano de interesse</label>
+                <select id="plano" name="plano" required aria-describedby="err-plano">
+                  <option value="">Selecione um plano</option>
+                  <option value="START">RAGNAR START — R$ 119,90/mês</option>
+                  <option value="PRO">RAGNAR PRO — R$ 179,90/mês</option>
+                  <option value="BLACK">RAGNAR BLACK — R$ 259,90/mês</option>
+                </select>
+                <p class="field__error" id="err-plano" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="modalidade">Modalidade de interesse <span class="optional">(opcional)</span></label>
+                <select id="modalidade" name="modalidade">
+                  <option value="">Ainda não sei</option>
+                  <option value="Musculação">Musculação</option>
+                  <option value="Treinamento Funcional">Treinamento Funcional</option>
+                  <option value="HIIT">HIIT</option>
+                  <option value="Condicionamento Físico">Condicionamento Físico</option>
+                </select>
+              </div>
+
+              <p class="form__plan" id="planHint" aria-live="polite" hidden>Plano selecionado: <strong id="planHintName"></strong></p>
+
+              <div class="form__status" id="formStatus" role="alert" hidden></div>
+
+              <div class="form__footer">
+                <p class="fineprint">Demonstração: os dados não são enviados nem armazenados.</p>
+                <button class="btn btn--primary form__submit" id="submitBtn" type="submit">Enviar interesse</button>
+              </div>
+            </form>
+
+            <div class="success" id="signupSuccess" hidden>
+              <h3 class="success__title" id="successTitle" tabindex="-1">Interesse validado com sucesso.</h3>
+              <p class="success__text">Nenhum dado foi enviado. Este site é uma demonstração e não possui backend, envio de e-mail ou armazenamento.</p>
+              <dl class="success__summary" id="successSummary"></dl>
+              <button class="btn btn--dark" id="resetForm" type="button">Preencher outro formulário</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EQUIPE + RELATOS ===== -->
+    <section class="section section--dark registro" id="registro" aria-labelledby="registro-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="registro-title">Quem conduz o treino.</h2>
+          <p>Três profissionais fictícios para dar rosto à equipe RAGNAR — sem certificações ou registros inventados.</p>
+        </header>
+
+        <div class="roster">
+          <article class="roster__row reveal">
+            <figure class="member__media">
+              <img src="assets/images/equipe-1.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Rafael Moura, profissional fictício de musculação da RAGNAR">
+            </figure>
+            <div class="member__id">
+              <h3 class="member__name">Rafael Moura</h3>
+              <p class="member__role">Musculação</p>
+            </div>
+            <p class="member__bio">Rafael cuida dos treinos de força: técnica, progressão de carga e consistência. O foco é fazer cada série contar.</p>
+          </article>
+
+          <article class="roster__row reveal">
+            <figure class="member__media">
+              <img src="assets/images/equipe-2.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Camila Rocha, profissional fictícia de treinamento funcional da RAGNAR">
+            </figure>
+            <div class="member__id">
+              <h3 class="member__name">Camila Rocha</h3>
+              <p class="member__role">Treinamento Funcional</p>
+            </div>
+            <p class="member__bio">Camila conduz aulas de mobilidade, estabilidade e condicionamento com ritmo firme e atenção aos detalhes do movimento.</p>
+          </article>
+
+          <article class="roster__row reveal">
+            <figure class="member__media">
+              <img src="assets/images/equipe-3.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Diego Ramos, profissional fictício de HIIT e condicionamento da RAGNAR">
+            </figure>
+            <div class="member__id">
+              <h3 class="member__name">Diego Ramos</h3>
+              <p class="member__role">HIIT e Condicionamento</p>
+            </div>
+            <p class="member__bio">Diego comanda sessões intensas de HIIT e condicionamento, ajustando o estímulo para cada nível de aluno.</p>
+          </article>
+        </div>
+        <p class="fineprint team__note">Profissionais fictícios — projeto demonstrativo.</p>
+
+        <div class="notes" id="depoimentos" aria-labelledby="notes-title">
+          <div class="notes__head reveal">
+            <h3 class="notes__title" id="notes-title">Relatos de treino</h3>
+            <p class="notes__desc">Depoimentos demonstrativos, escritos para ilustrar a proposta da marca. Não representam avaliações reais de clientes.</p>
+          </div>
+
+          <div class="quotes">
+            <blockquote class="quote reveal">
+              <p class="quote__text">Cheguei achando que treinava pesado. Em três meses, entendi o que era treinar com método — e sem me machucar.</p>
+              <footer>
+                <p class="quote__author">Marina A.</p>
+                <p class="quote__meta">Aluna fictícia</p>
+              </footer>
+            </blockquote>
+
+            <blockquote class="quote reveal">
+              <p class="quote__text">O que mais me pegou foi a constância: o treino é difícil, mas sempre sei o que fazer quando chego.</p>
+              <footer>
+                <p class="quote__author">Bruno T.</p>
+                <p class="quote__meta">Aluno fictício</p>
+              </footer>
+            </blockquote>
+
+            <blockquote class="quote reveal">
+              <p class="quote__text">Não tem promessa mágica. Tem gente acompanhando de perto e um ambiente que puxa você para cima.</p>
+              <footer>
+                <p class="quote__author">Letícia F.</p>
+                <p class="quote__meta">Aluna fictícia</p>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DÚVIDAS (FAQ) ===== -->
+    <section class="section section--alt manual" id="manual" aria-labelledby="manual-title">
+      <div class="container">
+        <div class="faq__grid">
+          <aside class="faq__aside reveal">
+            <h2 id="manual-title">Perguntas diretas. Respostas curtas.</h2>
+            <p class="faq__aside-text">O essencial para decidir com calma antes da primeira visita.</p>
+            <p class="faq__aside-text">Ainda com dúvida? Fale com a recepção pelo telefone (00) 0000-0000 ou venha conhecer o espaço.</p>
+            <a class="text-link" href="#base">Ver endereço e horários <span aria-hidden="true">→</span></a>
+          </aside>
+
+          <div class="faq reveal">
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+                  <span class="faq__label">Como faço a matrícula?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
+                <p>Escolha um plano, preencha o formulário de interesse e a equipe entra em contato para combinar a visita e a contratação. Neste site demonstrativo, o formulário apenas valida os campos e não envia dados.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                  <span class="faq__label">Quais modalidades estão disponíveis?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+                <p>Musculação, treinamento funcional, HIIT e condicionamento físico — com horários e acompanhamento definidos conforme o plano.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                  <span class="faq__label">Quais planos existem?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+                <p>RAGNAR START (R$ 119,90/mês), RAGNAR PRO (R$ 179,90/mês) e RAGNAR BLACK (R$ 259,90/mês). Todos os valores e benefícios são fictícios, para demonstração.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                  <span class="faq__label">Existem planos mensais?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+                <p>Sim. Todos os planos são mensais, sem taxa de matrícula e sem fidelidade mínima. As condições são demonstrativas.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                  <span class="faq__label">Qual é o horário de funcionamento?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+                <p>Segunda a sexta, das 6h às 23h; sábado, das 8h às 14h; domingos e feriados, fechado. Horários fictícios, apenas para demonstração.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                  <span class="faq__label">Posso conhecer a academia antes de me matricular?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+                <p>Sim. Agende uma visita pelo formulário ou pelo telefone demonstrativo e conheça os ambientes antes de decidir.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+                  <span class="faq__label">A academia oferece acompanhamento?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden>
+                <p>Sim. Todos os planos incluem treino inicial montado na recepção. PRO e BLACK têm revisões e avaliações periódicas; BLACK inclui acompanhamento individual semanal.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <h3 class="faq__heading">
+                <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">
+                  <span class="faq__label">Os dados do formulário são enviados?</span>
+                  <span class="faq__icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq__a" id="faq-a8" role="region" aria-labelledby="faq-q8" hidden>
+                <p>Não. Este é um projeto demonstrativo sem backend. O formulário valida os campos no próprio navegador e mostra uma confirmação; nada é transmitido ou armazenado.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO / LOCALIZAÇÃO ===== -->
+    <section class="section section--paper base" id="base" aria-labelledby="base-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="base-title">Onde treinar.</h2>
+          <p>Endereço, horários e contatos fictícios, apenas para ilustrar a experiência completa do site.</p>
+        </header>
+
+        <div class="base__grid">
+          <div class="base__plate reveal">
+            <div class="contact__block">
+              <h3 class="contact__label">Endereço</h3>
+              <p class="contact__value">Rua das Indústrias, 1420 — Centro<br>Cidade Exemplo, SP</p>
+              <p class="contact__note">Endereço fictício. A RAGNAR não existe neste local.</p>
+            </div>
+
+            <div class="contact__block">
+              <h3 class="contact__label">Horários</h3>
+              <ul class="hours">
+                <li><span>Segunda a sexta</span><span>6h às 23h</span></li>
+                <li><span>Sábado</span><span>8h às 14h</span></li>
+                <li><span>Domingos e feriados</span><span>Fechado</span></li>
+              </ul>
+            </div>
+
+            <div class="contact__block">
+              <h3 class="contact__label">Contato</h3>
+              <p class="contact__value contact__email">contato@ragnar.exemplo<br>(00) 0000-0000</p>
+              <p class="contact__note">Canais fictícios — não envie informações reais.</p>
+            </div>
+
+            <div class="contact__action">
+              <a class="btn btn--primary" href="#solicitacao">Solicitar matrícula</a>
+            </div>
+          </div>
+
+          <figure class="map reveal">
+            <svg viewBox="0 0 600 450" role="img" aria-labelledby="map-title map-desc" preserveAspectRatio="xMidYMid meet">
+              <title id="map-title">Croqui ilustrativo de acesso à academia fictícia RAGNAR</title>
+              <desc id="map-desc">Desenho técnico estilizado com ruas, quarteirões e um marcador vermelho na Rua das Indústrias, 1420, endereço fictício.</desc>
+              <g class="croqui__band" fill="none">
+                <path d="M-20 120 L620 60"/>
+                <path d="M-20 320 L620 250"/>
+                <path d="M170 -20 L120 470"/>
+                <path d="M450 -20 L470 470"/>
+              </g>
+              <g class="croqui__center" fill="none">
+                <path d="M-20 120 L620 60"/>
+                <path d="M-20 320 L620 250"/>
+                <path d="M170 -20 L120 470"/>
+                <path d="M450 -20 L470 470"/>
+              </g>
+              <g class="croqui__block">
+                <rect x="48" y="36" width="76" height="42"/>
+                <rect x="214" y="28" width="120" height="42"/>
+                <rect x="500" y="14" width="72" height="32"/>
+                <rect x="24" y="150" width="86" height="112"/>
+                <rect x="190" y="150" width="58" height="62"/>
+                <rect x="490" y="120" width="84" height="92"/>
+                <rect x="46" y="350" width="60" height="70"/>
+                <rect x="166" y="346" width="124" height="66"/>
+                <rect x="322" y="332" width="98" height="78"/>
+                <rect x="505" y="300" width="70" height="110"/>
+              </g>
+              <text x="200" y="101" class="croqui__street" transform="rotate(-5.4 200 101)">Rua das Indústrias</text>
+              <circle cx="300" cy="208" r="46" class="croqui__ring"/>
+              <circle cx="300" cy="208" r="24" class="croqui__ring croqui__ring--strong"/>
+              <rect x="286" y="194" width="28" height="28" class="croqui__marker"/>
+              <rect x="295" y="203" width="10" height="10" class="croqui__marker-in"/>
+              <text x="358" y="200" class="croqui__name">RAGNAR</text>
+              <text x="358" y="216" class="croqui__small">Rua das Indústrias, 1420</text>
+              <g transform="translate(22 36)">
+                <path d="M0 -16 L7 10 L0 5 L-7 10 Z" class="croqui__north"/>
+                <text x="0" y="26" text-anchor="middle" class="croqui__small">N</text>
+              </g>
+            </svg>
+            <figcaption class="fineprint">Croqui de acesso ilustrativo — sem escala real.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="container">
+      <div class="footer__top">
+        <p class="footer__wordmark" id="footer-title" aria-label="RAGNAR">Ragnar</p>
+        <a class="btn btn--primary" href="#solicitacao">Solicitar matrícula</a>
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__col footer__col--about">
+          <p>Força construída com disciplina, constância e evolução. A RAGNAR é uma academia fictícia criada como projeto demonstrativo de site comercial.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Navegação do rodapé">
+          <h3 class="footer__title">Navegar</h3>
+          <ul class="footer__nav">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#protocolos">Modalidades</a></li>
+            <li><a href="#planta">Ambientes</a></li>
+            <li><a href="#niveis">Planos</a></li>
+            <li><a href="#solicitacao">Matrícula</a></li>
+            <li><a href="#registro">Equipe</a></li>
+            <li><a href="#manual">Dúvidas</a></li>
+            <li><a href="#base">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Contato</h3>
+          <p>Rua das Indústrias, 1420<br>Centro — Cidade Exemplo, SP</p>
+          <p>contato@ragnar.exemplo<br>(00) 0000-0000</p>
+          <p>Seg. a sex.: 6h–23h<br>Sábado: 8h–14h</p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Redes</h3>
+          <ul class="footer__nav">
+            <li><span>Instagram</span></li>
+            <li><span>YouTube</span></li>
+            <li><span>TikTok</span></li>
+          </ul>
+          <p class="footer__small">Perfis fictícios — não há links reais.</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> RAGNAR Academia. Projeto demonstrativo — marca fictícia. Todos os direitos reservados.</p>
+        <a class="footer__top-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+</body>
+</html>
