@@ -112,6 +112,11 @@ Título e descrição únicos, canonical, Open Graph e Twitter Card, `og-image.j
 14 imagens têm texto alternativo descritivo e atributos `width`/`height` iguais às dimensões
 reais dos arquivos.
 
+## Publicação
+
+- **GitHub:** https://github.com/Dellzxp/ragnar
+- **GitHub Pages:** https://dellzxp.github.io/ragnar/ (canonical, Open Graph, JSON-LD, `robots.txt` e `sitemap.xml` apontam para essa URL)
+
 ## Como executar localmente
 
 Qualquer servidor estático na pasta `ragnar/`:

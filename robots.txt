@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ragnar.example/sitemap.xml
+Sitemap: https://dellzxp.github.io/ragnar/sitemap.xml
